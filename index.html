@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saranne Ndamba — Finance & Investment Portfolio</title>
+<meta name="description" content="A portfolio of interactive finance platforms by Saranne Ndamba — MSc Finance & Investment Management. Treasury, private capital, hedge funds, IR, impact finance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0E0E10;
+    --bg-elevated: #17171A;
+    --bg-card: #1C1C20;
+    --ink: #F5F1E8;
+    --ink-dim: #A8A298;
+    --ink-muted: #6B665D;
+    --accent: #C9A961;
+    --accent-dim: #8B7A4A;
+    --border: #2A2A2E;
+    --border-hover: #3F3F45;
+    --serif: 'Fraunces', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-weight: 300;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  ::selection { background: var(--accent); color: var(--bg); }
+  a { color: inherit; text-decoration: none; }
+
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+  }
+
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    padding: 20px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: rgba(14, 14, 16, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-brand { font-family: var(--serif); font-size: 18px; font-weight: 500; letter-spacing: -0.01em; }
+  .nav-brand span { color: var(--accent); font-style: italic; }
+  .nav-links { display: flex; gap: 36px; font-size: 13px; letter-spacing: 0.02em; color: var(--ink-dim); }
+  .nav-links a { transition: color 0.2s; }
+  .nav-links a:hover { color: var(--ink); }
+  @media (max-width: 768px) { .nav-links { display: none; } }
+
+  .hero {
+    min-height: 100vh;
+    padding: 140px 32px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+  }
+
+  .hero-meta {
+    display: flex; align-items: center; gap: 16px; margin-bottom: 48px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--ink-muted);
+  }
+
+  .hero-meta .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent); animation: pulse 2.4s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.85); }
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(48px, 9vw, 128px);
+    font-weight: 300; line-height: 0.95;
+    letter-spacing: -0.035em; margin-bottom: 40px;
+    font-variation-settings: "SOFT" 50;
+  }
+  .hero h1 em { font-style: italic; color: var(--accent); font-weight: 400; }
+
+  .hero-sub {
+    font-family: var(--serif);
+    font-size: clamp(18px, 2vw, 22px);
+    font-weight: 300; font-style: italic;
+    color: var(--ink-dim); max-width: 720px;
+    line-height: 1.5; margin-bottom: 56px;
+  }
+
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 32px; max-width: 860px;
+    border-top: 1px solid var(--border); padding-top: 32px;
+  }
+  @media (max-width: 768px) { .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+
+  .stat .num {
+    font-family: var(--serif);
+    font-size: clamp(32px, 4.5vw, 48px);
+    font-weight: 400; color: var(--ink);
+    letter-spacing: -0.02em; line-height: 1;
+  }
+  .stat .label {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ink-muted); margin-top: 10px;
+  }
+
+  .section { padding: 120px 32px; border-top: 1px solid var(--border); }
+
+  .section-label {
+    display: flex; align-items: baseline; gap: 20px; margin-bottom: 64px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--ink-muted);
+  }
+  .section-label::before { content: ''; width: 40px; height: 1px; background: var(--accent); }
+
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 300; letter-spacing: -0.025em;
+    line-height: 1.05; margin-bottom: 24px; max-width: 900px;
+  }
+  .section-title em { font-style: italic; color: var(--accent); }
+
+  .section-intro {
+    font-family: var(--serif); font-size: 19px;
+    font-weight: 300; font-style: italic;
+    color: var(--ink-dim); max-width: 680px;
+    line-height: 1.55; margin-bottom: 80px;
+  }
+
+  .projects { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; }
+
+  .project {
+    grid-column: span 6;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 40px; position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer; overflow: hidden;
+    min-height: 380px;
+    display: flex; flex-direction: column;
+  }
+
+  .project.featured {
+    grid-column: span 12;
+    min-height: 320px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px; align-items: center;
+    padding: 56px;
+  }
+
+  @media (max-width: 900px) {
+    .project, .project.featured { grid-column: span 12; grid-template-columns: 1fr; gap: 24px; padding: 32px; }
+  }
+
+  .project:hover { border-color: var(--accent-dim); transform: translateY(-4px); }
+
+  .project::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    opacity: 0; transition: opacity 0.4s;
+  }
+  .project:hover::before { opacity: 1; }
+
+  .project-num {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; color: var(--ink-muted);
+    margin-bottom: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+
+  .project-tag {
+    font-size: 10px; padding: 4px 10px;
+    border: 1px solid var(--border); border-radius: 100px;
+    color: var(--ink-dim); letter-spacing: 0.1em;
+  }
+
+  .project-name {
+    font-family: var(--serif); font-size: 36px;
+    font-weight: 400; letter-spacing: -0.02em;
+    line-height: 1.05; margin-bottom: 12px;
+  }
+  .project.featured .project-name { font-size: 44px; }
+  .project-name em { font-style: italic; color: var(--accent); }
+
+  .project-tagline {
+    font-family: var(--serif); font-style: italic;
+    color: var(--ink-dim); font-size: 16px;
+    margin-bottom: 20px; line-height: 1.4;
+  }
+
+  .project-desc {
+    font-size: 14.5px; line-height: 1.65;
+    color: var(--ink-dim); margin-bottom: 28px; flex: 1;
+  }
+
+  .project-tech { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+
+  .tech-pill {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 5px 11px;
+    background: rgba(201, 169, 97, 0.08);
+    border: 1px solid rgba(201, 169, 97, 0.2);
+    color: var(--accent); border-radius: 3px;
+  }
+
+  .project-link {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--ink);
+    padding-bottom: 6px; border-bottom: 1px solid var(--accent);
+    width: fit-content; transition: gap 0.3s;
+  }
+  .project-link:hover { gap: 16px; }
+  .project-link::after { content: '→'; font-family: var(--sans); font-size: 14px; }
+
+  .featured-decor {
+    font-family: var(--serif);
+    font-size: 180px; line-height: 0.85;
+    color: var(--accent); opacity: 0.08;
+    text-align: right; user-select: none;
+    letter-spacing: -0.04em;
+  }
+  .featured-decor em { font-style: italic; }
+
+  .projects-loading {
+    grid-column: 1 / -1;
+    text-align: center; padding: 80px 0;
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 2fr;
+    gap: 80px; align-items: start;
+  }
+  @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+  .about-label {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink-muted);
+    position: sticky; top: 120px;
+  }
+
+  .about-prose p {
+    font-family: var(--serif); font-size: 22px;
+    font-weight: 300; line-height: 1.55;
+    color: var(--ink); margin-bottom: 28px;
+    letter-spacing: -0.005em;
+  }
+  .about-prose p em { color: var(--accent); font-style: italic; }
+
+  .about-meta {
+    margin-top: 48px;
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 32px 48px; padding-top: 32px;
+    border-top: 1px solid var(--border);
+  }
+
+  .about-meta dt {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ink-muted); margin-bottom: 8px;
+  }
+  .about-meta dd { font-family: var(--serif); font-size: 17px; color: var(--ink); }
+
+  .contact { padding: 160px 32px 80px; text-align: center; border-top: 1px solid var(--border); }
+
+  .contact-label {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--ink-muted); margin-bottom: 32px;
+  }
+
+  .contact h2 {
+    font-family: var(--serif);
+    font-size: clamp(48px, 8vw, 104px);
+    font-weight: 300; letter-spacing: -0.03em;
+    line-height: 1; margin-bottom: 16px;
+  }
+  .contact h2 em { font-style: italic; color: var(--accent); }
+
+  .contact-email {
+    display: inline-block;
+    font-family: var(--serif);
+    font-size: clamp(22px, 3vw, 32px);
+    font-style: italic; color: var(--accent);
+    border-bottom: 1px solid var(--accent-dim);
+    padding-bottom: 8px; margin: 40px 0 56px;
+    transition: color 0.2s;
+  }
+  .contact-email:hover { color: var(--ink); }
+
+  .contact-links {
+    display: flex; justify-content: center; gap: 40px;
+    flex-wrap: wrap;
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--ink-dim);
+  }
+
+  .contact-links a {
+    padding-bottom: 4px; border-bottom: 1px solid var(--border);
+    transition: all 0.2s;
+  }
+  .contact-links a:hover { color: var(--accent); border-color: var(--accent); }
+
+  footer {
+    padding: 40px 32px; text-align: center;
+    border-top: 1px solid var(--border);
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+
+  .reveal {
+    opacity: 0; transform: translateY(32px);
+    transition: opacity 0.9s cubic-bezier(0.2, 0, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0, 0.2, 1);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  .projects .project {
+    opacity: 0; transform: translateY(32px);
+    transition: opacity 0.9s cubic-bezier(0.2, 0, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0, 0.2, 1);
+  }
+  .projects .project.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#top" class="nav-brand">Saranne <span>Ndamba</span></a>
+  <div class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-meta reveal">
+      <span class="dot"></span>
+      <span>Portfolio · Finance &amp; Investment Management · MMXXVI</span>
+    </div>
+
+    <h1 class="reveal">
+      Finance, <em>rebuilt</em><br>
+      in the open.
+    </h1>
+
+    <p class="hero-sub reveal">
+      Interactive platforms spanning treasury, private capital, hedge fund analytics,
+      investor relations, and impact finance — built to prove capability through execution, not credentials alone.
+    </p>
+
+    <div class="hero-stats reveal">
+      <div class="stat"><div class="num" id="stat-projects">—</div><div class="label">Live Platforms</div></div>
+      <div class="stat"><div class="num">7+</div><div class="label">Years Finance</div></div>
+      <div class="stat"><div class="num">MSc</div><div class="label">Fin. &amp; Inv. Mgmt</div></div>
+      <div class="stat"><div class="num">EN · FR</div><div class="label">Bilingual</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="container">
+    <div class="section-label reveal">Selected Work · 2025–2026</div>
+    <h2 class="section-title reveal">Each project <em>solves</em> a real problem I could be hired to work on.</h2>
+    <p class="section-intro reveal">
+      These aren't toys. They're production platforms — built end-to-end, deployed live, and mapped to specific roles at specific firms. Click through, interact, explore.
+    </p>
+
+    <div class="projects" id="projects-grid">
+      <div class="projects-loading">Loading projects…</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-label reveal">The Author</div>
+
+    <div class="about-grid">
+      <div class="about-label reveal">About</div>
+
+      <div class="about-prose">
+        <p class="reveal">I'm <em>Saranne Ndamba</em> — a finance professional with seven years of hands-on experience in financial management, treasury, and cross-border operations, and an MSc in Finance &amp; Investment Management from the University of Salford and Robert Kennedy College.</p>
+
+        <p class="reveal">My path has been unconventional. I entered the workforce at eighteen, grew into a Finance Manager role, and built rigour where rigour was needed — not where it was taught. I learned Python and web development the same way I learned financial modeling: because the job demanded it and I wanted to go further than the job required.</p>
+
+        <p class="reveal">This portfolio is the result. Platforms mapped to specific roles and firms — proof that <em>capability is demonstrated, not claimed</em>.</p>
+
+        <dl class="about-meta reveal">
+          <div><dt>Based</dt><dd>Johannesburg, open to relocation</dd></div>
+          <div><dt>Languages</dt><dd>English · Français (professional)</dd></div>
+          <div><dt>Currencies traded</dt><dd>ZAR · USD · EUR · GBP · CHF</dd></div>
+          <div><dt>Target roles</dt><dd>Treasury · PE · IR · Private Credit</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-label reveal">Let's build something together</div>
+  <h2 class="reveal">Ready when <em>you</em> are.</h2>
+  <a href="mailto:saranne.ndamba@outlook.com" class="contact-email reveal">saranne.ndamba@outlook.com</a>
+  <div class="contact-links reveal">
+    <a href="https://www.linkedin.com/in/sarannendamba" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/Anne71-cloud" target="_blank" rel="noopener">GitHub</a>
+    <a href="tel:+27784074857">+27 78 407 4857</a>
+  </div>
+</section>
+
+<footer>
+  © MMXXVI Saranne Ndamba · Designed &amp; Built End-to-End
+</footer>
+
+<script>
+  function esc(str) {
+    if (str == null) return '';
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function renderProject(p, index) {
+    const num = String(index + 1).padStart(2, '0');
+    const isFeatured = !!p.featured;
+    const featuredClass = isFeatured ? ' featured' : '';
+    const numLabel = isFeatured ? num + ' / Featured' : num;
+
+    const tags = (p.tags || [])
+      .map(t => '<span class="tech-pill">' + esc(t) + '</span>')
+      .join('');
+
+    const decor = isFeatured
+      ? '<div class="featured-decor">' + esc((p.name || '').trim().charAt(0)) + '<em>' + esc(p.nameAccent || '') + '</em></div>'
+      : '';
+
+    const mainContent =
+      '<div class="project-num"><span>' + esc(numLabel) + '</span><span class="project-tag">' + esc(p.category || '') + '</span></div>' +
+      '<h3 class="project-name">' + esc(p.name || '') + '<em>' + esc(p.nameAccent || '') + '</em></h3>' +
+      '<p class="project-tagline">' + esc(p.tagline || '') + '</p>' +
+      '<p class="project-desc">' + esc(p.description || '') + '</p>' +
+      '<div class="project-tech">' + tags + '</div>' +
+      '<span class="project-link">View Platform</span>';
+
+    const body = isFeatured
+      ? '<div>' + mainContent + '</div>' + decor
+      : mainContent;
+
+    return '<a href="' + esc(p.url || '#') + '" target="_blank" rel="noopener" class="project' + featuredClass + '">' + body + '</a>';
+  }
+
+  async function loadProjects() {
+    const grid = document.getElementById('projects-grid');
+    try {
+      const res = await fetch('projects.json?v=' + Date.now());
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      const projects = data.projects || [];
+
+      document.getElementById('stat-projects').textContent = projects.length;
+
+      grid.innerHTML = projects.map((p, i) => renderProject(p, i)).join('');
+
+      const cards = grid.querySelectorAll('.project');
+      const cardsArr = Array.from(cards);
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            const idx = cardsArr.indexOf(e.target);
+            setTimeout(() => e.target.classList.add('visible'), Math.max(0, idx) * 80);
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      cards.forEach(el => io.observe(el));
+
+    } catch (err) {
+      console.error('Portfolio load error:', err);
+      grid.innerHTML = '<div class="projects-loading">Could not load projects. Please refresh.</div>';
+    }
+  }
+
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => io.observe(el));
+
+  window.addEventListener('load', () => {
+    document.querySelectorAll('.hero .reveal').forEach((el, i) => {
+      setTimeout(() => el.classList.add('visible'), 100 + i * 120);
+    });
+  });
+
+  loadProjects();
+</script>
+
+</body>
+</html>
