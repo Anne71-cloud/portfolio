@@ -7,8 +7,27 @@
       "nameAccent": "IQ",
       "tagline": "Institutional treasury & collateral management.",
       "description": "Six-module platform covering bilateral CSA collateral tracking (€2.14B), cash optimization across repos, MMFs, T-Bills and term deposits, margin call simulation, cheapest-to-deliver engine, and GFC-style stress testing. Built to demonstrate competence for corporate treasury and collateral management roles at tier-1 banks.",
-      "tags": ["ISDA/CSA", "Repo & MMF", "Stress Testing", "CTD Optimization"],
+      "tags": [
+        "ISDA/CSA",
+        "Repo & MMF",
+        "Stress Testing",
+        "CTD Optimization"
+      ],
       "url": "https://tresoriq-dashboard.netlify.app/"
+    },
+    {
+      "category": "Credit Analysis",
+      "name": "LVMH ",
+      "nameAccent": "Credit Memo",
+      "tagline": "Bank-style credit assessment from audited financials.",
+      "description": "Three-scenario credit model and two-page lending memo for LVMH, built entirely from the group's audited FY2023–25 statements and H1 2026 results. Reconciled historicals, leverage and coverage ratios, Base / Downside / Severe stress projections to FY2028, and an Approve recommendation on a €500m unsecured RCF with monitoring triggers.",
+      "tags": [
+        "Credit Analysis",
+        "Excel Modelling",
+        "Scenario Analysis",
+        "Credit Memo"
+      ],
+      "url": "https://github.com/Anne71-cloud/lvmh-credit-analysis"
     },
     {
       "category": "Private Capital",
@@ -16,7 +35,11 @@
       "nameAccent": "Edge",
       "tagline": "Cross-border PE investment committee memorandum.",
       "description": "Full €280M cross-border healthcare platform IC memo — NovaMed Diagnostics across France, Benelux, DACH, and UK. Investment thesis, commercial due diligence, 100-day value creation plan, returns analysis (2.1× MOIC / 24.8% IRR base), and a dedicated multi-currency treasury strategy layer. Built for McKinsey Private Capital.",
-      "tags": ["LBO Modeling", "Multi-Currency", "IC Memo"],
+      "tags": [
+        "LBO Modeling",
+        "Multi-Currency",
+        "IC Memo"
+      ],
       "url": "https://capitalledge.netlify.app/"
     },
     {
@@ -25,7 +48,11 @@
       "nameAccent": "Edge Analytics",
       "tagline": "Hedge fund research & alternative data signals.",
       "description": "Quantitative research platform covering 24 managers across 6 strategies. Fama-French 5 + momentum factor decomposition, NLP sentiment (FinBERT), social momentum signals, walk-forward backtesting with transaction costs, and multi-factor VaR with regime analysis. Serious quant architecture, end-to-end.",
-      "tags": ["FinBERT NLP", "Fama-French", "VaR / CVaR"],
+      "tags": [
+        "FinBERT NLP",
+        "Fama-French",
+        "VaR / CVaR"
+      ],
       "url": "https://quantedge-analytics.netlify.app/"
     },
     {
@@ -34,7 +61,11 @@
       "nameAccent": "IQ",
       "tagline": "Startup intelligence for Station F.",
       "description": "End-to-end VC platform with 24-startup pipeline across 5 stages, proprietary 5-dimension scoring matrix, full investment memo (DuniaPay, Franco-African fintech), Station F ecosystem map, 6-strategy sourcing playbook, and VC network mapping with stage/sector/geo match scoring. Built for a Startups & Investment Internship at Station F.",
-      "tags": ["Deal Flow", "Investment Memo", "Fintech Africa"],
+      "tags": [
+        "Deal Flow",
+        "Investment Memo",
+        "Fintech Africa"
+      ],
       "url": "https://fluxvc.netlify.app/"
     },
     {
@@ -43,7 +74,11 @@
       "nameAccent": "IQ",
       "tagline": "Private credit investment analysis.",
       "description": "Multi-currency private credit platform: portfolio overview, credit analysis, LBO modeling, covenant monitoring, investment memo builder, and macro dashboard. Currency toggle across USD, EUR, GBP, and ZAR. Designed for private credit associate roles.",
-      "tags": ["LBO", "Covenants", "Credit Memo"],
+      "tags": [
+        "LBO",
+        "Covenants",
+        "Credit Memo"
+      ],
       "url": "https://debtlens.netlify.app/"
     },
     {
@@ -52,7 +87,11 @@
       "nameAccent": "Intelligence",
       "tagline": "Investor relations & financial communication.",
       "description": "Bespoke IR platform built for TP Group (CAC 40, Paris: TEP) during my application for their IR & Financial Communication Manager role. Consensus tracking across 9 sell-side brokers, peer benchmarking, investor CRM with sentiment scoring, narrative library, and IR calendar. Multi-currency.",
-      "tags": ["Consensus", "Peer Benchmark", "Investor CRM"],
+      "tags": [
+        "Consensus",
+        "Peer Benchmark",
+        "Investor CRM"
+      ],
       "url": "https://tp-ir-intelligence.netlify.app/"
     },
     {
@@ -61,7 +100,11 @@
       "nameAccent": "IQ",
       "tagline": "HNW private banking advisory.",
       "description": "Demonstrative HNW private banking platform covering portfolio construction, credit solutions, and French estate planning — SCI, assurance-vie, démembrement, Pacte Dutreil. Built in French finance conventions for Parisian private banks.",
-      "tags": ["Estate Planning", "French Fiscalité", "HNW"],
+      "tags": [
+        "Estate Planning",
+        "French Fiscalité",
+        "HNW"
+      ],
       "url": "https://patrimoineiq.netlify.app/"
     },
     {
@@ -70,7 +113,11 @@
       "nameAccent": "IQ",
       "tagline": "Multi-family office advisory platform.",
       "description": "Four-module MFO platform inspired by the Morgan & Cie architecture-ouverte methodology. Client 360° onboarding, patrimoine structuring simulator (6 strategies, full succession tax modeling), consolidated multi-asset monitoring, and prospection CRM. Four-currency display.",
-      "tags": ["SCI · Dutreil", "Succession Tax", "MFO CRM"],
+      "tags": [
+        "SCI · Dutreil",
+        "Succession Tax",
+        "MFO CRM"
+      ],
       "url": "https://familyoffice12.netlify.app/"
     },
     {
@@ -79,7 +126,11 @@
       "nameAccent": "IQ",
       "tagline": "Innovative finance for humanitarian impact.",
       "description": "Strategic toolkit for innovative finance instruments addressing the $2.1T annual financing gap — blended finance capital stack structuring with waterfall modeling, investment thesis builder, results-based financing simulator (SIBs/DIBs), and SDG-aligned impact metrics. Built for multilateral Business Innovation Units.",
-      "tags": ["Blended Finance", "RBF / DIBs", "SDG Metrics"],
+      "tags": [
+        "Blended Finance",
+        "RBF / DIBs",
+        "SDG Metrics"
+      ],
       "url": "https://impactfinanceiq.netlify.app/"
     },
     {
@@ -88,7 +139,11 @@
       "nameAccent": "Command Center",
       "tagline": "Deep-tech FP&A for Hello Tomorrow.",
       "description": "FP&A platform built during my application to Hello Tomorrow, the Paris-based deep-tech venture organisation. Rolling forecasts, variance analysis, KPI dashboards, and scenario modeling tailored to deep-tech financial dynamics.",
-      "tags": ["Forecasting", "Variance", "Scenario"],
+      "tags": [
+        "Forecasting",
+        "Variance",
+        "Scenario"
+      ],
       "url": "https://hello-tomorrow-fpa.netlify.app/"
     },
     {
@@ -97,7 +152,11 @@
       "nameAccent": "Pilot",
       "tagline": "Group treasury management.",
       "description": "Group treasury platform for consolidated multi-entity cash positioning. Built to demonstrate corporate treasury analyst/manager capability — forecasting, liquidity management, and cash pooling.",
-      "tags": ["Cash Pooling", "Liquidity", "Forecasting"],
+      "tags": [
+        "Cash Pooling",
+        "Liquidity",
+        "Forecasting"
+      ],
       "url": "https://cash-pilot-treasury.netlify.app/"
     },
     {
@@ -106,7 +165,11 @@
       "nameAccent": "Toolkit",
       "tagline": "Operational resilience & 2nd line of defence.",
       "description": "Regulatory-aligned operational resilience framework mapping critical functions and dependencies, scenario testing under severe-but-plausible disruptions, and maturity scoring across DORA, FINMA, PRA, and BCBS. Built for 2nd line of defence roles at Swiss and EU banks.",
-      "tags": ["DORA", "FINMA", "BCBS"],
+      "tags": [
+        "DORA",
+        "FINMA",
+        "BCBS"
+      ],
       "url": "https://resilience-toolkit.netlify.app/"
     },
     {
@@ -115,7 +178,11 @@
       "nameAccent": "Treasury",
       "tagline": "Python-built FX exposure dashboard.",
       "description": "My first Python production deployment — a live Streamlit dashboard tracking cash positions across ZAR, USD, EUR, and GBP with real-time FX feeds via yfinance, consolidated exposures, and 30-day trend visualisation. Full GitHub pipeline to Streamlit Cloud.",
-      "tags": ["Python", "Streamlit", "Plotly"],
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Plotly"
+      ],
       "url": "https://treasury-dashboard-kzrnqhh3rawc6ryqjtvjvf.streamlit.app/"
     }
   ]
